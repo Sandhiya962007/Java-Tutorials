@@ -167,6 +167,6 @@ Through these programs, I am developing the ability to:
 - Improve problem-solving skills through regular coding practice.
 
 
-⭐ This repository represents my continuous learning journey in Java programming.
+This repository represents my continuous learning journey in Java programming.
 
 **Learning by Coding | Improving by Practicing | Growing with Java**
